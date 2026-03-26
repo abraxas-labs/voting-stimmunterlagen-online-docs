@@ -4,33 +4,23 @@ The product [SonarQube](https://www.sonarqube.org/) is used for static code anal
 
 The quality profiles used for this are stored in the [sonar-quality-profiles](./sonar-quality-profiles/) directory.
 
-## VOTING Stimmunterlagen Online - Service (Backend)
+## Component Metrics
 
-### Used Quality Profiles
-
-- [C# - Abraxas Way v1.3](./sonar-quality-profiles/CSharp%20Quality%20Profile%20-%20Abraxas%20v1.3.xml)
-
-### Version
-
-v2.15.1
-
-### Quality Report
-
-![SonarQube Report - VOTING Stimmunterlagen - Online Service](SonarQube%20Report%20-%20VOTING%20Stimmunterlagen%20Service.png)
-
-## VOTING Stimmunterlagen Online - WebApp (Frontend)
-
-### Used Quality Profiles
-
-- [CSS - Abraxas Way v1.1](./sonar-quality-profiles/CSS%20Quality%20Profile%20-%20Abraxas%20v1.1.xml)
-- [HTML - Abraxas Way v1.1](./sonar-quality-profiles/HTML%20Quality%20Profile%20-%20Abraxas%20v1.1.xml)
-- [JavaScript - Abraxas Way v1.4](./sonar-quality-profiles/JavaScript%20Quality%20Profile%20-%20Abraxas%20v1.4.xml)
-- [TypeScript - Abraxas Way v1.5](./sonar-quality-profiles/TypeScript%20Quality%20Profile%20-%20Abraxas%20v1.5.xml)
-
-### Version
-
-v2.5.0
-
-### Quality Report
-
-![SonarQube Report - VOTING Stimmunterlagen Online - Frontend](SonarQube%20Report%20-%20VOTING%20Stimmunterlagen%20WebApp.png)
+| Metric | Service | WebApp |
+| --- | --- | --- |
+| Type | Backend | Frontend |
+| Version | `v2.47.2` | `v3.26.4` |
+| Used Quality Profiles | Abraxas v1.4 way (cs)<br>Abraxas v1.0 way (docker)<br>Sonar way (json)<br>Abraxas v1.2 way (xml)<br>Abraxas v1.0 way (yaml) | Abraxas v1.1 way (css)<br>Abraxas v1.6 way (ts)<br>Abraxas v1.2 way (web) |
+| Quality Gate | `OK` | `OK` |
+| Vulnerabilities | 0 | 0 |
+| Bugs | 1 | 2 |
+| Code Smells | 266 | 101 |
+| Accepted Issues | 33 | 7 |
+| Security Hotspots | 1 | 0 |
+| Coverage | 89.9% | 0.0% |
+| Duplicated Lines | 0.4% | 0.5% |
+| Lines to Cover | 12,411 | 2,083 |
+| Lines of Code (ncloc) | 19,393 | 13,438 |
+| Maintainability Rating | A | A |
+| Reliability Rating | C | C |
+| Security Rating | A | A |
